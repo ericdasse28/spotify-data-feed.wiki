@@ -14,8 +14,8 @@ Plan d'action de migration vers Django 4
 
 Toilettage de code
 ------------------
-- [ ] Corriger les erreurs générées par `flake8`
-- [ ] Formater le code avec `black`
+- [x] Corriger les erreurs générées par `flake8`
+- [x] Formater le code avec `black`
 - [ ] Retirer le token du code principal
 
 Installer une CI GitHub
