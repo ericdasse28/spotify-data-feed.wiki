@@ -16,7 +16,7 @@ Toilettage de code
 ------------------
 - [x] Corriger les erreurs générées par `flake8`
 - [x] Formater le code avec `black`
-- [ ] Intégration de dotenv pour la gestion des variables d'environnement nécessaires au projet (USER_ID, TOKEN)
+- [x] Intégration de dotenv pour la gestion des variables d'environnement nécessaires au projet (USER_ID, TOKEN)
 
 Installer une CI GitHub
 -----------------------
