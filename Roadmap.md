@@ -20,3 +20,8 @@ Toilettage de code
 
 Installer une CI GitHub
 -----------------------
+
+
+Intégrer un calendrier
+----------------------
+Le calendrier permettra de définir une période précise pour les chansons récemment écoutées
