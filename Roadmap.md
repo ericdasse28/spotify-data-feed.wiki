@@ -9,7 +9,7 @@ Plan d'action de migration vers Django 4
 - [x] Renseigner les dépendances de dev dans un fichier dev-requirements.txt
 - [x] Rajouter Django aux dépendances
 - [x] Créer un environnement virtuel et installer les dépendances
-- [ ] Créer un projet django spotify-data-feed
+- [x] Créer un projet django spotify_feed
 
 
 Toilettage de code
@@ -17,6 +17,15 @@ Toilettage de code
 - [x] Corriger les erreurs générées par `flake8`
 - [x] Formater le code avec `black`
 - [x] Intégration de dotenv pour la gestion des variables d'environnement nécessaires au projet (USER_ID, TOKEN)
+
+Migration vers Django
+---------------------
+- [x] Relier Django à PostgreSQL
+
+Extraction
+++++++++++
+- [x] Créer une application d'extraction (nommée `extractor`)
+- [ ] Créer un modèle `MyPlayedTracks`
 
 Installer une CI GitHub
 -----------------------
