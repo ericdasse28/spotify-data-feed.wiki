@@ -22,7 +22,7 @@ Migration vers Django
 ---------------------
 - [x] Relier Django à PostgreSQL
 
-## Extraction
+**Extraction**
 - [x] Créer une application d'extraction (nommée `extractor`)
 - [ ] Créer un modèle `MyPlayedTracks`
 
