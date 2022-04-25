@@ -21,6 +21,7 @@ Toilettage de code
 Migration vers Django
 ---------------------
 - [x] Relier Django à PostgreSQL
+- [ ] Mettre à jour le readme
 
 **Extraction**
 - [x] Créer une application d'extraction (nommée `extractor`)
