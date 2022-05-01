@@ -27,6 +27,7 @@ Migration vers Django
 - [x] Créer une application d'extraction (nommée `extractor`)
 - [x] Créer un modèle `MyPlayedTracks`
 - [ ] Implémentation en TDD
+  - [ ] Connexion à l'API de Spotify grâce au client ID
 
 Installer une CI GitHub
 -----------------------
