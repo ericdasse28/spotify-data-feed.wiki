@@ -25,7 +25,8 @@ Migration vers Django
 
 **Extraction**
 - [x] Créer une application d'extraction (nommée `extractor`)
-- [ ] Créer un modèle `MyPlayedTracks`
+- [x] Créer un modèle `MyPlayedTracks`
+- [ ] Implémentation en TDD
 
 Installer une CI GitHub
 -----------------------
