@@ -21,17 +21,25 @@ Toilettage de code
 Migration vers Django
 ---------------------
 - [x] Relier Django à PostgreSQL
+- [ ] Rectification de l'arborescence du code
 - [ ] Mettre à jour le readme
 
 **Extraction**
 - [x] Créer une application d'extraction (nommée `extractor`)
 - [x] Créer un modèle `MyPlayedTracks`
 - [ ] Implémentation en TDD
+  - [x] Récupération de chansons écoutées avant une période donnée
+  - [ ] Récupération de chansons écoutées après une période donnée
+  - [ ] Mise en place d'un mock pour les appels API
   - [ ] Connexion à l'API de Spotify grâce au client ID
+
+Documentation
+-------------
+Mettre en place une documentation avec sphinx
 
 Installer une CI GitHub
 -----------------------
-
+- [ ] Mettre en place un hook
 
 Intégrer un calendrier
 ----------------------
