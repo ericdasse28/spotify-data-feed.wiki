@@ -35,14 +35,29 @@ Migration vers Django
 Il s'agit de formatter les données reçues de l'API Spotify pour qu'elles
 correspondent au modèle `MyPlayedTracks`
 
-- [ ] Créer une dataclasse pour représenter les données en provenance de Spotify
-- [ ] Implémenter le formatage et le stockage des données dans la base de données
-- [ ] Changer s'il y a lieu les types des champs du modèle `MyPlayedTracks`
-- [ ] Intégrer les images des chansons
+- [x] Créer une dataclasse pour représenter les données en provenance de Spotify
+- [ ] Implémenter le formatage des données dans la base de données
 
-Améliorations Django
---------------------
+Améliorations
+-------------
+- [ ] Changer s'il y a lieu les types des champs du modèle `MyPlayedTracks`
+- [ ] Ajouter l'album de chaque chanson
+- [ ] Faire un modèle pour les artistes ainsi qu'une relation many-to-many entre les chansons et les artistes
+- [ ] Intégrer les images des chansons
+- [ ] Ajouter la durée des chansons dans le modèle
+- [ ] Ajouter un attribut pour décrire si la chanson est explicite ou non
+- [ ] Ajouter un modèle pour les requêtes de chansons
+
+**Améliorations Django**
   - [ ] Amélioration du système d'authentification: Connexion à l'API de Spotify grâce au client ID
+
+Intégration de d'autres sources
+-------------------------------
+Deezer ? Youtube ? Youtube Music ?
+Une liste de sources ?
+
+Migration vers une architecture hexagonale
+------------------------------------------
 
 Documentation
 -------------
