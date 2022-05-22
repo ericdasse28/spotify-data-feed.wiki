@@ -27,11 +27,22 @@ Migration vers Django
 **Extraction**
 - [x] Créer une application d'extraction (nommée `extractor`)
 - [x] Créer un modèle `MyPlayedTracks`
-- [ ] Implémentation en TDD
+- [x] Implémentation en TDD
   - [x] Récupération de chansons écoutées avant une période donnée
-  - [ ] Récupération de chansons écoutées après une période donnée
-  - [ ] Mise en place d'un mock pour les appels API
-  - [ ] Connexion à l'API de Spotify grâce au client ID
+  - [x] Récupération de chansons écoutées après une période donnée
+
+**Transformation**
+Il s'agit de formatter les données reçues de l'API Spotify pour qu'elles
+correspondent au modèle `MyPlayedTracks`
+
+- [ ] Créer une dataclasse pour représenter les données en provenance de Spotify
+- [ ] Implémenter le formatage et le stockage des données dans la base de données
+- [ ] Changer s'il y a lieu les types des champs du modèle `MyPlayedTracks`
+- [ ] Intégrer les images des chansons
+
+Améliorations Django
+--------------------
+  - [ ] Amélioration du système d'authentification: Connexion à l'API de Spotify grâce au client ID
 
 Documentation
 -------------
@@ -39,6 +50,8 @@ Mettre en place une documentation avec sphinx
 
 Installer une CI GitHub
 -----------------------
+- [ ] Faire en sorte que les tests ne fassent pas de vrais appels à l'API de Spotify (VCR?)
+- [ ] Mettre en place des actions GitHub
 - [ ] Mettre en place un hook
 
 Intégrer un calendrier
