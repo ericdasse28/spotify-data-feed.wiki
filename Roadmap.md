@@ -32,6 +32,7 @@ Migration vers Django
   - [x] Récupération de chansons écoutées après une période donnée
 
 **Transformation**
+
 Il s'agit de formatter les données reçues de l'API Spotify pour qu'elles
 correspondent au modèle `MyPlayedTracks`
 
