@@ -36,7 +36,13 @@ Il s'agit de formatter les données reçues de l'API Spotify pour qu'elles
 correspondent au modèle `MyPlayedTracks`
 
 - [x] Créer une dataclasse pour représenter les données en provenance de Spotify
-- [ ] Implémenter le formatage des données dans la base de données
+- [x] Implémenter le formatage des données dans la base de données
+- [x] Ajouter une fixture paramétrisée au test de formatage
+- [x] Créer un test pour s'assurer que les timestamps des données ainsi produites sont uniques
+
+**Chargement en base de données**
+Définir les données à charger...
+La conception laisse à désirer
 
 Améliorations
 -------------
